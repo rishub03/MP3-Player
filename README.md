@@ -1,4 +1,4 @@
-# Custom PCB MP3 Player (iPod Classic Inspired)
+# Custom PCB MP3 Player
 
 A bare-metal embedded systems project — custom PCB MP3 player 
 built from scratch using STM32F411CEU6, KiCad 9.0, and Embedded C.
